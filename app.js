@@ -19,6 +19,8 @@ var contactSchema = new mongoose.Schema({
 
 var Contact = mongoose.model('Contact', contactSchema);
 
+console.log("This is added")
+
 // EXPRESS SPECIFIC STUFF
 app.use('/static', express.static('static')) // For serving static files
 app.use(express.urlencoded())
